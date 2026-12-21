@@ -12,7 +12,7 @@ sidebar: true
 
 <div align="center" style={{ padding: '0% 25% 0% 25%' }}>
   <img src="/tooling/neow3j.png" alt="neow3j" width="75%" style={{ padding: '0% 0% 5% 0%' }}/> 
-  <h1> <a href="https://github.com/neow3j/neow3j">neow3j</a> <sub><small>v3.25.1</small></sub></h1>
+  <h1> <a href="https://github.com/neow3j/neow3j">neow3j</a> <sub><small>v3.25.2</small></sub></h1>
 </div>
 
 ## 1. Introduction
@@ -45,7 +45,7 @@ You can either click on `Use this template` within GitHub to create your own rep
 
 ```bash
 git clone https://github.com/neow3j/neow3j-boilerplate-contracts.git
-cd neow3j-boilerplate-contracts && git checkout -b devportal-quickstart-tutorial
+cd neow3j-boilerplate-contracts && git checkout devportal-quickstart-tutorial
 ```
 
 :::note
@@ -70,7 +70,7 @@ This compiles the smart contract class `HelloWorldSmartContract`, and places a N
 
 The neow3j compiler can also be invoked in Java code. This is practical if you are using Java code to deploy your contract and want to compile your contract in the same code.
 
-You will find an example for the compiler usage `com.axlabs.helloworld.Deployment` in the boilerplate project.
+You will find an example for the compiler usage `com.axlabs.boilerplate.Deployment` in the boilerplate project.
 
 ```java
 CompilationUnit res = new Compiler().compile(HelloWorldSmartContract.class.getCanonicalName());
@@ -79,9 +79,10 @@ CompilationUnit res = new Compiler().compile(HelloWorldSmartContract.class.getCa
 The compilation result is a `CompilationUnit` which gives access to the NEF file and the contract manifest. They are used to call the `ContractManagement` contract - a contract that is native to the Neo blockchain.
 
 ```java
-TransactionBuilder builder = new ContractManagement(neow3j)
-    .deploy(res.getNefFile(), res.getManifest(), hash160(owner))
-    .signers(signer);
+Transaction transaction = new ContractManagement(neow3j)
+        .deploy(res.getNefFile(), res.getManifest())
+        .signers(signer)
+        .sign();
 ```
 
 ## 4. Development
@@ -100,7 +101,7 @@ When writing smart contracts testing is of utmost importance to feel confidence 
 
 __Manual Testing__
 
-Before you deploy your contract on the Neo mainnet, you will probably want to test it on a private network on your machine and then on testnet. For local testing we recommend using the Neo Blockchain Toolkit mentioned in the [dev environment](#development-environment) section. The boilerplate repository already contains a `default.neo-express` configuration file that defines a private network with one account called Alice. In VS Code open the command palette and type "Start blockchain". Execute the command. The private net will start. Again in the command palatte type "Transfer assets" and execute the command. Transfer 100 GAS from genesis to Alice. This is will create a transaction on the private net. Now you can run the main method in `com.axlabs.helloworld.Deployment` (of the boilerplate repo) to deploy the contract on the private net.
+Before you deploy your contract on the Neo mainnet, you will probably want to test it on a private network on your machine and then on testnet. For local testing we recommend using the Neo Blockchain Toolkit mentioned in the [dev environment](#development-environment) section. The boilerplate repository already contains a `default.neo-express` configuration file that defines a private network with one account called Alice. In VS Code open the command palette and type "Start blockchain". Execute the command. The private net will start. Again in the command palatte type "Transfer assets" and execute the command. Transfer 100 GAS from genesis to Alice. This is will create a transaction on the private net. Now you can run the main method in `com.axlabs.boilerplate.Deployment` (of the boilerplate repo) to deploy the contract on the private net.
 
 :::tip
 The underlying tool used for running private networks is Neo-Express. It can be separately installed and used as a [command line tool](https://github.com/neo-project/neo-express#installation).

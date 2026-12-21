@@ -6,13 +6,13 @@ author: AxLabs
 tags: ["NEP-11", "JAVA", "NEOW3J"]
 skill: beginner
 image: "./assets/neow3j-padded.png"
-source: "https://github.com/neow3j/neow3j-examples-java/blob/a7ea819d00e57f4577f9bd3d423d24d4b87fbb06/src/main/java/io/neow3j/examples/contractdevelopment/contracts/NonFungibleToken.java"
+source: "https://github.com/neow3j/neow3j-examples-java/blob/430ef277d92911a9a46994ffc3f0431339749f5c/src/main/java/io/neow3j/examples/contractdevelopment/contracts/NonFungibleToken.java"
 sidebar: true
 ---
 
 <div align="center" style={{ padding: '0% 25% 0% 25%' }}>
   <img src="/tooling/neow3j.png" alt="neow3j" width="75%" style={{ padding: '0% 0% 5% 0%' }}/>
-  <h1> <a href="https://github.com/neow3j/neow3j">neow3j</a> <sub><small>v3.25.1</small></sub></h1>
+  <h1> <a href="https://github.com/neow3j/neow3j">neow3j</a> <sub><small>v3.25.2</small></sub></h1>
 </div>
 
 Neow3j is a development toolkit that provides easy and reliable tools to build Neo dApps and Smart Contracts using the Java platform (Java, Kotlin, Android). Check out [neow3j.io](https://neow3j.io) for more detailed information on neow3j and the technical documentation.
@@ -72,7 +72,7 @@ import io.neow3j.devpack.events.Event4Args;
 @SupportedStandard(neoStandard = NeoStandard.NEP_11)
 @Permission(contract = "*")
 public class NonFungibleToken {
-    
+
     // Alice's address
     static final Hash160 owner = StringLiteralHelper.addressToScriptHash("NM7Aky765FG8NhhwtxjXRx7jEL1cnw7PBP");
 
@@ -763,7 +763,7 @@ The filenames can deviate according to what the contract's name is. REad more ab
 
 :::
 
-Now, the contract's `.manifest.json` and `.nef` files can be used to deploy the contract. Neow3j's SDK can be used to do so. Check out the [DeployFromFiles.java](https://github.com/neow3j/neow3j-examples-java/blob/4d82df91c27bf9d4992c166e1ae98045bd24fbbd/src/main/java/io/neow3j/examples/contractdevelopment/DeployFromFiles.java) example about how to deploy a contract with its manifest and NEF files.
+Now, the contract's `.manifest.json` and `.nef` files can be used to deploy the contract. Neow3j's SDK can be used to do so. Check out the [DeployFromFiles.java](https://github.com/neow3j/neow3j-examples-java/blob/430ef277d92911a9a46994ffc3f0431339749f5c/src/main/java/io/neow3j/examples/contractdevelopment/DeployFromFiles.java) example about how to deploy a contract with its manifest and NEF files.
 
 ## About
 
