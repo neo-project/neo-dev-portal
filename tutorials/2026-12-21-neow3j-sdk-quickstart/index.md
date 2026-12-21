@@ -12,7 +12,7 @@ sidebar: true
 
 <div align="center" style={{ padding: '0% 25% 0% 25%' }}>
   <img src="/tooling/neow3j.png" alt="neow3j" width="75%" style={{ padding: '0% 0% 5% 0%' }}/> 
-  <h1> <a href="https://github.com/neow3j/neow3j">neow3j</a> <sub><small>v3.25.1</small></sub></h1>
+  <h1> <a href="https://github.com/neow3j/neow3j">neow3j</a> <sub><small>v3.25.2</small></sub></h1>
 </div>
 
 ## 1. Introduction
@@ -45,7 +45,7 @@ You can either click on `Use this template` within GitHub to create your own rep
 
 ```bash
 git clone https://github.com/neow3j/neow3j-boilerplate-sdk.git
-cd neow3j-boilerplate-sdk && git checkout -b devportal-quickstart-tutorial
+cd neow3j-boilerplate-sdk && git checkout devportal-quickstart-tutorial
 ```
 
 :::note
