@@ -24,7 +24,7 @@
 ```json
 {
     "jsonrpc": "2.0",
-    "id": "1",
+    "id": 1,
     "result": {
         "localrootindex": 602,
         "validatedrootindex": 602
